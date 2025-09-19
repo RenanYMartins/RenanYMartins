@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+div align = "center">
+  <a href="https://github.com/RenanYMartins">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RenanYMartins&layout=compact&langs_count=168&theme=nightowl"/>
+</div>
+
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=006aa2&height=120&section=footer"/>
